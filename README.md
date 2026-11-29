@@ -55,27 +55,6 @@ Facts, table rows, one-liners, and Rapid Facts backed by the [`QuestionBank/`](Q
 
 ---
 
-## Repository Structure
-
-```text
-SSSC/
-├── index.html                      # Shelf & library overview
-├── print-all.html                  # Complete 19-volume printable compendium
-├── *.html                          # 19 individual subject handbooks
-├── assets/
-│   ├── site.css                    # Layout, PYQ badge styles & A4 @media print rules
-│   ├── app.js                      # Navigation, TOC scrollspy, density toggle & search
-│   └── search-index.json           # Generated cross-library search index (4,665 entries)
-├── QuestionBank/                   # Source PYQ markdown banks (Haryana, RRB NTPC, SSC)
-└── scratch/                        # Build, digest, sync & QA PowerShell utilities
-    ├── qb_digests/                 # Flattened subject digests extracted from QuestionBank/
-    ├── rebuild_search_index.ps1    # Rebuilds assets/search-index.json from HTML handbooks
-    ├── sync_all_pyq_artifacts.ps1  # Syncs print-all.html, index.html, search index & validates
-    └── final_proofread_audit.ps1   # Audits stats, tables, TOC, and HTML text hygiene
-```
-
----
-
 ## Local Usage & Maintenance
 
 ### Serve Locally
