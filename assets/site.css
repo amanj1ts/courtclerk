@@ -4,4 +4,5 @@
 .pyq-hpyq{background:#fce8e6;border-color:#f2b8b3;color:#9b1c1c}
 .pyq-rrb{background:#e6f4ea;border-color:#a8dab5;color:#137333}
 .pyq-ssc{background:#e8f0fe;border-color:#aecbfa;color:#1967d2}
+.body-p,.blueprint p,.bp-body,.cover-scope,.ch-title,.cover-title,.print-cover p{max-width:none}
 @media print{.pyq-tag{font-size:5.8pt;padding:.4pt 2.6pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
