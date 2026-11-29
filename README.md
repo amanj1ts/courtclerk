@@ -42,6 +42,7 @@ Facts, table rows, one-liners, and Rapid Facts backed by the [`QuestionBank/`](Q
 | 17 | Objective English | [`english-objective.html`](english-objective.html) | 9 | 6 | 100 | 383 / 0 / 0 |
 | 18 | Vocabulary Booster | [`english-booster.html`](english-booster.html) | 8 | 12 | 80 | 57 / 0 / 0 |
 | 19 | Descriptive English (Essays, Letters, Precis, Translation) | [`english-descriptive.html`](english-descriptive.html) | 6 | 4 | — | — |
+| **2-Day** | **Last-48-Hour Final Revision Dossier (All 19 Volumes)** | [`final-revision.html`](final-revision.html) | 11 | 25 | 100 | 1,193 PYQ tags (48h blitz) |
 | **All** | **Complete Printable Book** | [`print-all.html`](print-all.html) | **210** | **188** | **2,080** | **2,319 / 1,412 / 2,347** |
 
 ---
@@ -52,6 +53,27 @@ Facts, table rows, one-liners, and Rapid Facts backed by the [`QuestionBank/`](Q
 - **Dense vs. Comfortable Reading Mode:** Toggle layout density from the top bar (saved in `localStorage` under `sssc-density`).
 - **A4 Print Edition:** Dedicated print styles in [`assets/site.css`](assets/site.css) format both individual handbooks and the unified 19-handbook compendium ([`print-all.html`](print-all.html)) for clean A4 100%-scale printing.
 - **Exam-Trap Callouts & Recall Banks:** High-confusion exam traps highlighted with `.trap`, paired with one-liners and numbered Rapid Fact recall grids (`#ch-rf`).
+
+---
+
+## Repository Structure
+
+```text
+SSSC/
+├── index.html                      # Shelf & library overview
+├── print-all.html                  # Complete 19-volume printable compendium
+├── *.html                          # 19 individual subject handbooks
+├── assets/
+│   ├── site.css                    # Layout, PYQ badge styles & A4 @media print rules
+│   ├── app.js                      # Navigation, TOC scrollspy, density toggle & search
+│   └── search-index.json           # Generated cross-library search index (4,665 entries)
+├── QuestionBank/                   # Source PYQ markdown banks (Haryana, RRB NTPC, SSC)
+└── scratch/                        # Build, digest, sync & QA PowerShell utilities
+    ├── qb_digests/                 # Flattened subject digests extracted from QuestionBank/
+    ├── rebuild_search_index.ps1    # Rebuilds assets/search-index.json from HTML handbooks
+    ├── sync_all_pyq_artifacts.ps1  # Syncs print-all.html, index.html, search index & validates
+    └── final_proofread_audit.ps1   # Audits stats, tables, TOC, and HTML text hygiene
+```
 
 ---
 
