@@ -43,6 +43,7 @@ Facts, table rows, one-liners, and Rapid Facts backed by the [`QuestionBank/`](Q
 | 18 | Vocabulary Booster | [`english-booster.html`](english-booster.html) | 8 | 12 | 80 | 57 / 0 / 0 |
 | 19 | Descriptive English (Essays, Letters, Precis, Translation) | [`english-descriptive.html`](english-descriptive.html) | 6 | 4 | — | — |
 | **2-Day** | **Last-48-Hour Final Revision Dossier (All 19 Volumes)** | [`final-revision.html`](final-revision.html) | 11 | 25 | 100 | 1,193 PYQ tags (48h blitz) |
+| **MCQs** | **Sectional MCQs Practice Bank (16 Sections)** | [`mcqs.html`](mcqs.html) | 16 | — | — | 640 New Target + 800 QuestionBank (1,440) |
 | **All** | **Complete Printable Book** | [`print-all.html`](print-all.html) | **210** | **188** | **2,080** | **2,319 / 1,412 / 2,347** |
 
 ---

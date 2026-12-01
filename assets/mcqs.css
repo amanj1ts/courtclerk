@@ -1,0 +1,444 @@
+/* SSSC Court Clerk 2026 · Sectional MCQs Styles */
+.mcq-hub { margin: 0 auto; max-width: 980px; }
+
+/* Section switcher grid */
+.mcq-sec-bar {
+  background: var(--card);
+  border: 1px solid var(--line);
+  margin: 22px 0 18px;
+  padding: 14px 16px;
+}
+.mcq-sec-head {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.mcq-sec-head-title {
+  color: var(--ink);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.mcq-overall-meta {
+  color: var(--muted);
+  font-size: 11.5px;
+}
+.mcq-overall-meta strong { color: var(--ink); }
+
+.mcq-sec-grid {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: repeat(4, 1fr);
+}
+.mcq-sec-btn {
+  align-items: flex-start;
+  background: #fbf9f3;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--acc, var(--ink));
+  border-radius: 3px;
+  color: var(--ink-2);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 8px 10px;
+  text-align: left;
+  transition: border-color .15s, background .15s, box-shadow .15s;
+}
+.mcq-sec-btn:hover {
+  background: #f4efe3;
+  border-color: var(--line-2);
+}
+.mcq-sec-btn.active {
+  background: #fff;
+  border-color: var(--ink);
+  border-left-color: var(--acc, var(--crimson));
+  box-shadow: 0 3px 10px -6px rgba(15, 41, 73, .35);
+}
+.mcq-sec-btn-top {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.mcq-sec-num {
+  color: var(--crimson);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 9.5px;
+  font-weight: 700;
+}
+.mcq-sec-score {
+  color: var(--muted);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 9.5px;
+}
+.mcq-sec-score.done { color: #15803d; font-weight: 700; }
+.mcq-sec-name {
+  color: var(--ink);
+  font-size: 11.8px;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+/* Active section banner & toolbar */
+.mcq-stage-head {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 2.5px solid var(--ink);
+  margin-bottom: 16px;
+  padding: 16px 18px 14px;
+}
+.mcq-stage-top {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+}
+.mcq-stage-kicker {
+  color: var(--crimson);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.mcq-stage-title {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 4px 0;
+}
+.mcq-stage-sub {
+  color: var(--muted);
+  font-size: 12.5px;
+  margin: 0;
+}
+.mcq-handbook-link {
+  background: #fbf9f3;
+  border: 1px solid var(--line-2);
+  border-radius: 3px;
+  color: var(--ink);
+  display: inline-flex;
+  font-size: 11px;
+  font-weight: 600;
+  gap: 5px;
+  padding: 6px 10px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.mcq-handbook-link:hover { border-color: var(--ink); background: #fff; }
+
+/* Scoreboard */
+.mcq-scoreboard {
+  border-bottom: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 14px 0 12px;
+}
+.mcq-sb-cell {
+  border-right: 1px solid var(--line);
+  padding: 8px 10px;
+}
+.mcq-sb-cell:last-child { border-right: 0; }
+.mcq-sb-n {
+  color: var(--ink);
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.05;
+}
+.mcq-sb-n.good { color: #15803d; }
+.mcq-sb-n.bad { color: var(--crimson); }
+.mcq-sb-l {
+  color: var(--muted);
+  display: block;
+  font-size: 9px;
+  letter-spacing: .12em;
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+.mcq-meter {
+  background: #ece7db;
+  border-radius: 2px;
+  height: 5px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  width: 100%;
+}
+.mcq-meter-fill {
+  background: #15803d;
+  height: 100%;
+  transition: width .2s ease;
+  width: 0;
+}
+
+/* Controls row */
+.mcq-controls {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+}
+.mcq-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.mcq-pill {
+  background: #fbf9f3;
+  border: 1px solid var(--line-2);
+  border-radius: 3px;
+  color: var(--ink-2);
+  cursor: pointer;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 5px 10px;
+  transition: background .12s, border-color .12s, color .12s;
+}
+.mcq-pill:hover { background: #f2ede0; border-color: var(--ink); }
+.mcq-pill.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #f8f0e0;
+}
+.mcq-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.mcq-filter-input {
+  background: #fff;
+  border: 1px solid var(--line-2);
+  border-radius: 3px;
+  color: var(--ink);
+  font-size: 11.5px;
+  height: 29px;
+  outline: none;
+  padding: 0 9px;
+  width: 165px;
+}
+.mcq-filter-input:focus { border-color: var(--ink); }
+.mcq-act-btn {
+  background: #fff;
+  border: 1px solid var(--line-2);
+  border-radius: 3px;
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  height: 29px;
+  padding: 0 10px;
+}
+.mcq-act-btn:hover { background: #f4efe3; border-color: var(--ink); }
+.mcq-act-btn.danger:hover { border-color: var(--crimson); color: var(--crimson); }
+.mcq-act-btn.active {
+  background: var(--crimson);
+  border-color: var(--crimson);
+  color: #fff;
+}
+
+/* Question cards */
+.mcq-list { display: flex; flex-direction: column; gap: 12px; }
+.mcq-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 15px 17px 14px;
+  transition: border-color .15s;
+}
+.mcq-card.answered-right { border-left: 3.5px solid #15803d; }
+.mcq-card.answered-wrong { border-left: 3.5px solid var(--crimson); }
+
+.mcq-card-meta {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.mcq-qnum {
+  color: var(--crimson);
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
+}
+.mcq-badges {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.mcq-badge {
+  border-radius: 2px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  padding: 2px 6px;
+  text-transform: uppercase;
+}
+.mcq-badge-new { background: #eff6ff; border: 1px solid #bfdbfe; color: #1d4ed8; }
+.mcq-badge-hpyq { background: #fce8e6; border: 1px solid #f2b8b3; color: #9b1c1c; }
+.mcq-badge-rrb { background: #e6f4ea; border: 1px solid #a8dab5; color: #137333; }
+.mcq-badge-ssc { background: #e8f0fe; border: 1px solid #aecbfa; color: #1967d2; }
+.mcq-topic-tag {
+  color: var(--muted);
+  font-size: 10.5px;
+}
+
+.mcq-stem {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.52;
+  margin: 0 0 12px;
+}
+.mcq-stem u { text-decoration-color: var(--crimson); text-underline-offset: 3px; }
+
+.mcq-opts {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: 1fr 1fr;
+}
+.mcq-opt {
+  align-items: flex-start;
+  background: #fbf9f3;
+  border: 1px solid var(--line-2);
+  border-radius: 3px;
+  color: #1f2d3d;
+  cursor: pointer;
+  display: flex;
+  gap: 9px;
+  padding: 9px 11px;
+  text-align: left;
+  transition: background .12s, border-color .12s, transform .06s;
+  width: 100%;
+}
+.mcq-opt:hover:not(:disabled) {
+  background: #f2ece0;
+  border-color: var(--ink);
+}
+.mcq-opt:active:not(:disabled) { transform: scale(.995); }
+.mcq-opt:disabled { cursor: default; }
+
+.mcq-opt-key {
+  background: #fff;
+  border: 1px solid var(--line-2);
+  border-radius: 2px;
+  color: var(--ink);
+  flex: none;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+  height: 20px;
+  line-height: 18px;
+  text-align: center;
+  width: 20px;
+}
+.mcq-opt-text {
+  flex: 1;
+  font-size: 13px;
+  line-height: 1.42;
+}
+.mcq-opt-status {
+  flex: none;
+  font-size: 11px;
+  font-weight: 700;
+  margin-left: auto;
+  padding-left: 4px;
+}
+
+/* Answered option states */
+.mcq-card.is-revealed .mcq-opt.opt-dim {
+  opacity: .68;
+}
+.mcq-opt.opt-correct {
+  background: #ecfdf3 !important;
+  border-color: #16a34a !important;
+  color: #14532d !important;
+  opacity: 1 !important;
+}
+.mcq-opt.opt-correct .mcq-opt-key {
+  background: #16a34a;
+  border-color: #16a34a;
+  color: #fff;
+}
+.mcq-opt.opt-correct .mcq-opt-status { color: #15803d; }
+
+.mcq-opt.opt-wrong {
+  background: #fef2f2 !important;
+  border-color: #dc2626 !important;
+  color: #7f1d1d !important;
+  opacity: 1 !important;
+}
+.mcq-opt.opt-wrong .mcq-opt-key {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #fff;
+}
+.mcq-opt.opt-wrong .mcq-opt-status { color: #b91c1c; }
+
+/* Explanation box */
+.mcq-exp {
+  background: #f9f5eb;
+  border: 1px solid #e4d9c4;
+  border-left: 3px solid var(--gold);
+  border-radius: 2px;
+  color: #293645;
+  font-size: 12.4px;
+  line-height: 1.5;
+  margin-top: 11px;
+  padding: 9px 12px;
+}
+.mcq-exp strong { color: var(--ink); }
+.mcq-exp-label {
+  color: #8a5a1c;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  margin-right: 6px;
+  text-transform: uppercase;
+}
+
+.mcq-empty {
+  background: var(--card);
+  border: 1px dashed var(--line-2);
+  color: var(--muted);
+  font-size: 13px;
+  padding: 28px 18px;
+  text-align: center;
+}
+
+.mcq-footer-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+@media (max-width: 1020px) {
+  .mcq-sec-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .mcq-opts { grid-template-columns: 1fr; }
+  .mcq-scoreboard { grid-template-columns: repeat(2, 1fr); }
+  .mcq-sb-cell:nth-child(2) { border-right: 0; }
+  .mcq-sb-cell:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .mcq-sec-grid { grid-template-columns: 1fr; }
+  .mcq-filter-input { width: 100%; }
+}
+
+@media print {
+  .mcq-sec-bar, .mcq-controls, .mcq-actions, .mcq-footer-nav, .mcq-handbook-link { display: none !important; }
+  .mcq-card { break-inside: avoid; border: 1px solid #bbb; margin-bottom: 8pt; padding: 7pt 9pt; }
+  .mcq-stem { font-size: 8.8pt; margin-bottom: 5pt; }
+  .mcq-opts { grid-template-columns: 1fr 1fr; gap: 4pt; }
+  .mcq-opt { padding: 3pt 6pt; font-size: 7.8pt; }
+}
