@@ -5,4 +5,13 @@
 .pyq-rrb{background:#e6f4ea;border-color:#a8dab5;color:#137333}
 .pyq-ssc{background:#e8f0fe;border-color:#aecbfa;color:#1967d2}
 .body-p,.blueprint p,.bp-body,.cover-scope,.ch-title,.cover-title,.print-cover p{max-width:none}
+#navToggle{display:grid;transition:background-color .15s,border-color .15s}
+#navToggle[aria-expanded="true"]{background:#f5f1e6;border-color:#c6bda9}
+@media (min-width:901px){
+  .shell{overflow-x:clip}
+  html.sidebar-anim .sidebar{transition:margin-left .22s cubic-bezier(.4,0,.2,1),opacity .18s ease,visibility .22s}
+  html.sidebar-anim .doc-wrap,html.sidebar-anim .foot{transition:max-width .22s cubic-bezier(.4,0,.2,1)}
+  html.sidebar-collapsed .sidebar{margin-left:-276px;opacity:0;pointer-events:none;visibility:hidden}
+  html.sidebar-collapsed .doc-wrap,html.sidebar-collapsed .foot{max-width:1060px}
+}
 @media print{.pyq-tag{font-size:5.8pt;padding:.4pt 2.6pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}}

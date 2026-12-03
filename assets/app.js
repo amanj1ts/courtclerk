@@ -16,17 +16,68 @@
   if (document.readyState === "complete") jumpToHash();
   else window.addEventListener("load", jumpToHash, { once: true });
 
-  /* ---------- mobile nav ---------- */
+  /* ---------- collapsible sidebar & mobile nav ---------- */
+  const root = document.documentElement;
   const sidebar = $("#sidebar");
   const scrim = $("#navScrim");
   const navToggle = $("#navToggle");
-  const closeNav = () => { sidebar?.classList.remove("open"); scrim?.classList.remove("open"); };
-  navToggle?.addEventListener("click", () => {
-    sidebar?.classList.toggle("open");
-    scrim?.classList.toggle("open");
-  });
+  const mqMobile = window.matchMedia("(max-width: 900px)");
+  const isMobile = () => mqMobile.matches;
+
+  const getPref = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+  const setPref = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+
+  if (getPref("sssc-sidebar") === "collapsed") {
+    root.classList.add("sidebar-collapsed");
+  }
+
+  const syncNavButton = () => {
+    if (!navToggle) return;
+    const open = isMobile()
+      ? Boolean(sidebar?.classList.contains("open"))
+      : !root.classList.contains("sidebar-collapsed");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    const label = open ? "Hide left pane" : "Show left pane";
+    navToggle.setAttribute("aria-label", label);
+    navToggle.setAttribute("title", `${label} ([)`);
+  };
+
+  const closeNav = () => {
+    sidebar?.classList.remove("open");
+    scrim?.classList.remove("open");
+    syncNavButton();
+  };
+
+  const toggleSidebar = () => {
+    if (isMobile()) {
+      const open = sidebar?.classList.toggle("open");
+      scrim?.classList.toggle("open", Boolean(open));
+    } else {
+      root.classList.add("sidebar-anim");
+      const collapsed = root.classList.toggle("sidebar-collapsed");
+      setPref("sssc-sidebar", collapsed ? "collapsed" : "expanded");
+    }
+    syncNavButton();
+  };
+
+  navToggle?.addEventListener("click", toggleSidebar);
   scrim?.addEventListener("click", closeNav);
-  $$("#sidebar a").forEach(a => a.addEventListener("click", closeNav));
+  $$("#sidebar a").forEach(a => a.addEventListener("click", () => {
+    if (isMobile()) closeNav();
+  }));
+  mqMobile.addEventListener?.("change", () => {
+    if (!isMobile()) closeNav();
+    else syncNavButton();
+  });
+  document.addEventListener("keydown", (e) => {
+    const active = document.activeElement;
+    const inField = active && (/INPUT|TEXTAREA|SELECT/.test(active.tagName) || active.isContentEditable);
+    if (e.key === "[" && !e.ctrlKey && !e.metaKey && !e.altKey && !inField) {
+      e.preventDefault();
+      toggleSidebar();
+    }
+  });
+  syncNavButton();
 
   /* ---------- density ---------- */
   const densityBtn = $("#densityBtn");
