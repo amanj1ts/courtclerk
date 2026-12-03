@@ -15,3 +15,33 @@
   html.sidebar-collapsed .doc-wrap,html.sidebar-collapsed .foot{max-width:1060px}
 }
 @media print{.pyq-tag{font-size:5.8pt;padding:.4pt 2.6pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.btn-print-bw{background:#fff;border-color:var(--ink);color:var(--ink)}
+.btn-print-bw:hover{background:#f3efe5}
+@media print{
+  html.print-bw,html.print-bw body{background:#fff!important;color:#000!important;-webkit-print-color-adjust:economy!important;print-color-adjust:economy!important}
+  html.print-bw *,html.print-bw *:before,html.print-bw *:after{background:transparent!important;background-image:none!important;box-shadow:none!important;color:#000!important;filter:none!important;-webkit-print-color-adjust:economy!important;print-color-adjust:economy!important}
+  html.print-bw .cover-top,html.print-bw .cover-stats,html.print-bw .hero-stats,html.print-bw .pc-stats,html.print-bw .doc-end{border-color:#000!important}
+  html.print-bw .stat,html.print-bw .pc-stats>div{border-color:#999!important}
+  html.print-bw .blueprint{background:#fff!important;border:1px solid #000!important;border-left:2.5pt solid #000!important}
+  html.print-bw .toc,html.print-bw .toc-head,html.print-bw .toc-item{background:#fff!important;border-color:#999!important}
+  html.print-bw .toc-head{border-bottom:1pt solid #000!important}
+  html.print-bw .chapter-head{border-top:1.5pt solid #000!important}
+  html.print-bw .sec-h{border-top:.75pt solid #888!important}
+  html.print-bw .sec-n{background:#fff!important;border:1px solid #000!important;font-weight:700!important}
+  html.print-bw .part-divider{background:#fff!important;border-top:1.5pt solid #000!important;border-bottom:1.5pt solid #000!important;padding:5pt 0!important}
+  html.print-bw .trap{background:none!important;font-weight:700!important;text-decoration:underline!important;text-decoration-thickness:.75pt!important;text-underline-offset:1.5pt!important}
+  html.print-bw .tbl-wrap{background:#fff!important;border:1px solid #000!important}
+  html.print-bw .tbl thead th{background:#fff!important;border-bottom:1.25pt solid #000!important;border-right:1px solid #999!important;font-weight:700!important}
+  html.print-bw .tbl td{background:#fff!important;border-top:1px solid #bbb!important;border-right:1px solid #bbb!important}
+  html.print-bw .tbl tbody tr:nth-child(2n) td{background:#fff!important}
+  html.print-bw .facts{background:#fff!important;border-left:1px solid #888!important;border-top:1px solid #888!important}
+  html.print-bw .fact{background:#fff!important;border-right:1px solid #888!important;border-bottom:1px solid #888!important}
+  html.print-bw .ol-box{background:#fff!important;border:1px solid #000!important}
+  html.print-bw .ol-head{border-bottom:1px solid #000!important}
+  html.print-bw .ol-dot{border:3pt solid #000!important;height:0!important;width:0!important}
+  html.print-bw .oneliner{border-right:1px solid #bbb!important;border-bottom:1px solid #bbb!important}
+  html.print-bw .pc-rule{border-top:2pt solid #000!important;height:0!important}
+  html.print-bw .print-toc .dots{border-bottom:1px dotted #666!important}
+  html.print-bw .pyq-tag{background:#fff!important;border:1px solid #000!important;color:#000!important;font-weight:700!important}
+  html.print-bw .print-head{border-bottom:.5pt solid #000!important}
+}
