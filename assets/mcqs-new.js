@@ -3665,7 +3665,7 @@
     exp: "Calcutta FC is India's oldest football club (Salt Lake Stadium Kolkata = largest Indian football stadium); Royal Calcutta Golf Club = 1st golf club outside Britain (1st Indian hockey club = Calcutta). Terms: Parry = Fencing, Blue Line = Ice Hockey, Knockdown = Equestrian."
   },
 
-  /* ================= 14. CURRENT AFFAIRS 2026 (JAN-OCT) ================= */
+  /* ================= 14. CURRENT AFFAIRS 2026 (JAN-NOV) ================= */
   {
     id: "ca-new-01", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "2026 Defence Chiefs",
     q: "Who took charge in 2026 as India's 3rd Chief of Defence Staff (CDS) and 27th Chief of the Naval Staff (CNS) respectively?",
@@ -3945,6 +3945,181 @@
     opts: ["112th ILC; CPCB \u0026 AICTE","114th International Labour Conference (June 2026); \u0027Education to Employment and Enterprise\u0027 Standing Committee (NITI Aayog) \u0026 Him-CONNECT (MoEFCC + TERI)","110th ILC; UGC \u0026 NABARD","115th ILC; NCERT \u0026 CSIR"],
     ans: 1,
     exp: "June 2026: 114th ILO International Labour Conference adopted the first binding standard on platform work. NITI Aayog launched the 'Education to Employment and Enterprise' Standing Committee (May 2026), and MoEFCC + TERI held Him-CONNECT (Feb 2026)."
+  },
+  {
+    id: "ca-new-41", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 National Appointments",
+    q: "In November 2026, who succeeded Varsha Ashok Aglawe as the 55th Director-General of the Geological Survey of India (GSI), and who became the first Chairperson of India's National Sports Board (NSB)?",
+    opts: ["Dinesh Vitthalrao Ganvir (55th DG, GSI); Devesh Chaturvedi (1st NSB Chair)","Rahul Madan; Sandeep Sarkar","Venkata Ramana Akkaraju; Rajesh Kumar","Mandeep K. Bhandari; Praveen Vashista"],
+    ans: 0,
+    exp: "Nov 2026 appointments: 55th DG of GSI = Dinesh Vitthalrao Ganvir (succeeded 54th Varsha Aglawe); 1st National Sports Board (NSB) Chairperson = Devesh Chaturvedi; IBBI Chairperson = Rahul Madan; ICC Chair (re-elected 2nd term unopposed) = Jay Shah."
+  },
+  {
+    id: "ca-new-42", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Global Appointments",
+    q: "Match the November 2026 global milestone: (1) Bulgaria's first elected woman President, (2) Next President of the European Central Bank (ECB), (3) Asian Development Bank (ADB) Chief Economist, (4) First woman PM of Morocco.",
+    opts: ["1-Rumen Radev, 2-Christine Lagarde, 3-Indermit Gill, 4-Nabila Mounib","1-Kristalina Georgieva, 2-Mario Draghi, 3-Gita Gopinath, 4-Aziz Akhannouch","1-Ülle Madise, 2-Klaas Knot, 3-Raghuram Rajan, 4-Najla Bouden","1-Iliana Iotova, 2-Pablo Hernández de Cos, 3-Karthik Muralidharan, 4-Fatima Ezzahra El Mansouri"],
+    ans: 3,
+    exp: "Global firsts & appointments: Iliana Iotova became Bulgaria's 1st elected female President; Pablo Hernández de Cos was named next ECB President (succeeding C. Lagarde eff. Feb 2027); Karthik Muralidharan = ADB Chief Economist; Fatima Ezzahra El Mansouri = 1st Woman PM of Morocco."
+  },
+  {
+    id: "ca-new-43", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "132nd Constitutional Amdt Bill",
+    q: "Under the Constitution (132nd Amendment) Bill, 2026 (Bill No. 158, introduced in November 2026), maximum seat ceilings for Lok Sabha (Art. 81) and State Assemblies (Art. 170) are proposed to rise by 50% to ______ and ______ respectively, with the inter-State freeze extended until after which Census?",
+    opts: ["750 and 600; 2041 Census","850 (Lok Sabha) and 650 (State Assemblies); post-2051 Census","825 and 625; 2031 Census","900 and 700; 2061 Census"],
+    ans: 1,
+    exp: "Constitution (132nd Amendment) Bill, 2026 raises Lok Sabha ceiling from 550 to 850 (Art. 81) and State Assemblies from 500 to 650 (Art. 170), extends the delimitation freeze till post-2051 Census, and amends Art. 334A to enable 33% Women's Reservation by 2029 (requires Art. 368(2) + 50% state ratification)."
+  },
+  {
+    id: "ca-new-44", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Schemes & Maritime Rules",
+    q: "Which November 2026 Cabinet & regulatory package is INCORRECTLY matched?",
+    opts: ["Stand-Up India Scheme — Extended till 31 March 2031 (+2.5 lakh units)","Grid-Scale Energy Storage VGF — ₹14,500 Cr for 92 GWh BESS/PSP","Revised Maritime Flag Rules (Merchant Shipping Act 2025) — Blue Ensign for private merchant cargo ships","VISTAR (MoSPI) — 59 FC-16 surveys + 8th Economic Census + eSankhyiki Dashboard"],
+    ans: 2,
+    exp: "Under the Revised Maritime Flag Rules (first overhaul in 65 years), private merchant vessels hoist the Red Ensign (3:2), whereas Government-owned and MoD-contracted vessels hoist the Blue Ensign. Stand-Up India (2031), ₹14,500 Cr BESS VGF, VISTAR, and Agnipath +2-year extension are all accurate."
+  },
+  {
+    id: "ca-new-45", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Literary Prizes",
+    q: "Who became the oldest-ever winner (at age 81) of the 2026 Booker Prize in November 2026, and who won the Kamaladevi Chattopadhyay NIF Book Prize 2026?",
+    opts: ["M. John Harrison ('The End of Everything'); Sam Dalrymple ('Shattered Lands')","David Szalay; William Dalrymple","Samantha Harvey; Ramachandra Guha","Kazuo Ishiguro; Sunil Khilnani"],
+    ans: 0,
+    exp: "British author M. John Harrison (81) won the 2026 Booker Prize for 'The End of Everything' (£50,000 + Iris trophy). Sam Dalrymple won the 2026 Kamaladevi NIF Book Prize for 'Shattered Lands', while Edmund Richardson won the Baillie Gifford Prize."
+  },
+  {
+    id: "ca-new-46", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "57th IFFI & Grammy Nov 2026",
+    q: "At the 57th International Film Festival of India (IFFI 2026, Goa — Theme: 'Stories Without Borders'), which film won the Golden Peacock, who won Silver Peacock Best Actor (Male), and which became the first Tamil song nominated for a Grammy?",
+    opts: ["Visitation; Kartik Aaryan; Naatu Naatu","Aquí (Tiago Guedes, Portugal–France); Rishab Shetty ('Kantara: Ch. 1'); 'Varuvaai' (Subramania Bharati poem)","Article 370; Vikrant Massey; Mayura","Catching Dust; Mammootty; Kanne Kalaimaane"],
+    ans: 1,
+    exp: "At 57th IFFI 2026 (Focus: Spain), 'Aquí' won the Golden Peacock Best Film, Rishab Shetty won Best Actor ('Kantara: A Legend – Chapter 1'), Volker Schlöndorff won Best Director, and 'Varuvaai' (based on Subramania Bharati's poem) became the 1st Tamil song nominated at the 69th Grammys."
+  },
+  {
+    id: "ca-new-47", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Global & Peace Awards",
+    q: "Match the November 2026 award to its recipient/host: (1) 2025 Indira Gandhi Peace Prize, (2) Earthshot Prize 2026 Indian winner (hosted 1st time in Mumbai), (3) Kochon Prize 2026 (TB), (4) 54th International Emmy Founders Award.",
+    opts: ["1-António Guterres, 2-Tata Motors, 3-ICMR, 4-Ekta Kapoor","1-Navi Pillay, 2-Ola Electric, 3-WHO India, 4-Zoya Akhtar","1-Graça Machel (Mozambique), 2-Mahindra Last Mile Mobility, 3-Indian NGO REACH, 4-Bela Bajaria","1-Mia Mottley, 2-Ather Energy, 3-PATH India, 4-Karan Johar"],
+    ans: 2,
+    exp: "Nov 2026 honours: 2025 Indira Gandhi Peace Prize (₹1 Cr) = Graça Machel; Earthshot Prize 2026 (Mumbai) = Mahindra Last Mile Mobility (Clean Our Air); Kochon Prize 2026 (TB) = Indian NGO REACH; 54th Int'l Emmy Founders Award = Bela Bajaria."
+  },
+  {
+    id: "ca-new-48", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Swachh Survekshan & IITF 2026",
+    q: "In Swachh Survekshan 2025–26 (10th edition, Nov 2026), which city topped the Million+ category (with Indore dropping out of the top tier), and which states won Gold at the 45th IITF 2026 in New Delhi?",
+    opts: ["Surat; Maharashtra (State) \u0026 Gujarat (Thematic)","Greater Visakhapatnam (#1 Million+; Super League: Navi Mumbai, Surat, Vijayawada); Tamil Nadu (State) \u0026 Punjab (Thematic)","Indore (#1); Uttar Pradesh \u0026 Haryana","Lucknow (#1); Kerala \u0026 Rajasthan"],
+    ans: 1,
+    exp: "Swachh Survekshan 2025–26: Million+ Top 3 = Greater Visakhapatnam, Jabalpur, Lucknow; Super Swachh League = Navi Mumbai, Surat, Vijayawada. At 45th IITF 2026 ('Vikas aur Virasat'), Tamil Nadu won States Gold and Punjab won Thematic Gold (Ministry of Railways topped PM Surya Ghar Awards)."
+  },
+  {
+    id: "ca-new-49", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Climate & Tech Indices",
+    q: "Which of the following correctly captures India's November 2026 global rankings across CCPI 2027, CRI 2027, Lowy Asia Power Index 2026, and QS Asia Rankings 2027?",
+    opts: ["CCPI 28th (#4 Denmark), CRI 10th (Dominica #1), Asia Power 3rd (Major Powerhouse), QS Asia India #1 IIT Delhi (66th)","CCPI 10th, CRI 5th, Asia Power 4th, QS Asia India #1 IIT Bombay (40th)","CCPI 23rd, CRI 9th, Asia Power 2nd, QS Asia India #1 IISc (52nd)","CCPI 35th, CRI 15th, Asia Power 5th, QS Asia India #1 IIT Madras (71st)"],
+    ans: 0,
+    exp: "Nov 2026 Indices: CCPI 2027 = India 28th (down from 23rd in 2026; top 3 vacant, #4 Denmark); CRI 2027 = 10th; EPI 2026 = 176th/177; Lowy Asia Power = 3rd; QS Asia 2027 = IIT Delhi 66th; NSE = 3rd largest listed exchange globally; TOP500 #1 = China's LineShine."
+  },
+  {
+    id: "ca-new-50", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "RBI D-SIBs & Policy Rates Dec 2026",
+    q: "In RBI's 2026 list of Domestic Systemically Important Banks (D-SIBs), which three banks were retained along with their additional Common Equity Tier 1 (CET1) buffers, and what were CRR & SLR on 1 Dec 2026?",
+    opts: ["SBI (1.00%), PNB (0.40%), BoB (0.20%); CRR 4.50%, SLR 18.00%","SBI (0.60%), Axis (0.40%), Kotak (0.20%); CRR 4.00%, SLR 19.50%","SBI (0.80%, Bucket 4), HDFC Bank (0.40%, Bucket 2), ICICI Bank (0.20%, Bucket 1); CRR 3.00%, SLR 18.00%","SBI (0.80%), HDFC Bank (0.60%), Canara Bank (0.20%); CRR 3.50%, SLR 18.50%"],
+    ans: 2,
+    exp: "RBI D-SIBs 2026 retained SBI (+0.80% CET1, Bucket 4), HDFC Bank (+0.40%, Bucket 2), and ICICI Bank (+0.20%, Bucket 1). Policy rates as on 1 Dec 2026: Repo 5.50%, SDF 5.25%, MSF/Bank Rate 5.75%, CRR 3.00%, SLR 18.00%."
+  },
+  {
+    id: "ca-new-51", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Defence Platforms & Drills",
+    q: "Identify the INCORRECT pair among November 2026 Indian defence updates:",
+    opts: ["20th Ex Surya Kiran — India–Nepal joint army exercise at Saljhandi (Nepal)","INS Vindhyagiri (Yard 3024) — 7th \u0026 final Project 17A Nilgiri-class stealth frigate delivered (GRSE)","5th Ex Tiger Triumph — Visakhapatnam (India–USA, 1st NDRF participation)","1st Ex Rahat Mitra — India–Bangladesh joint army drill in Dhaka"],
+    ans: 3,
+    exp: "Ex Rahat Mitra (1st edition, Chennai, Nov 2026) was a tri-service HADR exercise between India and Myanmar (not Bangladesh). Meanwhile, MALABAR 2026 (INS Sahyadri, Yokosuka), DAC Project 18A destroyers, Project 28A corvettes, and CRPF's 1st fatality-free year in 47 years are all verified Nov 2026 facts."
+  },
+  {
+    id: "ca-new-52", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Space, Biotech & Nuclear",
+    q: "Match the November 2026 S&T breakthrough: (1) PSLV-N1, (2) RAPP-8 (Rawatbhata, RJ), (3) Pioxaniliprole, (4) Muhammad Zeeshan Ali.",
+    opts: ["1-ISRO cryo stage, 2-Fusion reactor, 3-Malaria drug, 4-ISRO Gaganyaan pilot","1-India\u0027s 1st industry-built PSLV-XL (HAL \u0026 L\u0026T), 2-700 MWe PHWR criticality nod, 3-India\u0027s 1st indigenous insecticide molecule, 4-1st Pakistani astronaut (Shenzhou-24 to Tiangong)","1-Private CubeSat, 2-Solar plant, 3-Covid vaccine, 4-UAE astronaut","1-LVM3 upgrade, 2-SMR reactor, 3-Anti-TB antibody, 4-Bangladeshi researcher"],
+    ans: 1,
+    exp: "Nov 2026 S&T milestones: PSLV-N1 = 1st HAL–L&T manufactured PSLV-XL; RAPP-8 = 700 MWe PHWR in Rajasthan; Pioxaniliprole = India's 1st indigenous insecticide molecule (PI Industries); Muhammad Zeeshan Ali = 1st Pakistani astronaut aboard China's Shenzhou-24. (Also: ICAR-NIHSAD's H5N1 vaccine, IndiaAI Eka-1/Dhir/Chariot-1, JNCASR 6G THz chip)."
+  },
+  {
+    id: "ca-new-53", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Climate, NDC & Blue Flag",
+    q: "At COP31 in Antalya (Nov 2026), India announced its 3rd NDC (2031–35) targets, and three beaches in Maharashtra earned their first Blue Flag certification. Which targets & beaches are correct?",
+    opts: ["−40% intensity \u0026 50% non-fossil; Juhu, Versova, Alibaug","−45% intensity \u0026 55% non-fossil; Tarkarli, Ganpatipule, Kashid","−47% emission intensity \u0026 60% non-fossil power by 2035; Ladghar, Guhagar \u0026 Shrivardhan beaches","−50% intensity \u0026 Net Zero 2050; Murud, Vengurla, Harihareshwar"],
+    ans: 2,
+    exp: "India's 3rd NDC (2031–35): −47% emission intensity, 60% non-fossil electricity capacity, 3.5–4.0 Bt CO₂ sink (launched LeadIT 3.0 w/ Sweden & Brazil; COP32 in Addis Ababa 2027). Maharashtra's 1st Blue Flag beaches = Ladghar, Guhagar (Ratnagiri) & Shrivardhan (Raigad); Ladakh Black-necked Cranes = 108; Cyclones Murasu (India) & Akvan (Iran)."
+  },
+  {
+    id: "ca-new-54", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Summits, UNESCO & ICJ",
+    q: "Which country hosted the 49th ASEAN Summit and the first Quad Summit in a non-Quad nation in November 2026 (agreeing India will host the 2027 Quad Business Leaders' Forum in Mumbai), and which three Indian texts entered UNESCO's Memory of the World Asia-Pacific Register?",
+    opts: ["Manila (Philippines); Mahabharata, Kalhana\u0027s Rajatarangini \u0026 Kautilya\u0027s Arthashastra","Jakarta (Indonesia); Vedas, Upanishads \u0026 Natyashastra","Bangkok (Thailand); Ramcharitmanas, Gita \u0026 Panchatantra","Kuala Lumpur (Malaysia); Rigveda, Manusmriti \u0026 Tirukkural"],
+    ans: 0,
+    exp: "Manila (Philippines) hosted the 49th ASEAN & Quad Summits (2027 Chair: Singapore). UNESCO MoW Asia-Pacific Register added Mahabharata, Rajatarangini & Arthashastra. Also in Nov 2026: India joined 'Pax Silica' (San Francisco), Bahamas became 116th ISA member, ICJ found Myanmar guilty of Rohingya genocide, and Tajikistan exited the ICC."
+  },
+  {
+    id: "ca-new-55", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Nov 2026 Sports: Dakar, Cricket & F1",
+    q: "Match the November 2026 sporting milestone: (1) 4th Youth Olympics (Dakar) India tally, (2) India's 100th Chess Grandmaster, (3) Fastest List A 100 & 200 (28 & 52 balls in Doha), (4) Youngest F1 World Champion.",
+    opts: ["1-7 medals, 2-Ethan Vaz, 3-Shubman Gill, 4-Lando Norris","1-10 medals (2G/3S/5B), 2-Anuj Shrivatri (MP), 3-Vaibhav Sooryavanshi, 4-Kimi Antonelli (20y, Mercedes)","1-13 medals, 2-Aswath S, 3-Abhishek Sharma, 4-Oscar Piastri","1-8 medals, 2-Harshavardhan, 3-Rishabh Pant, 4-Max Verstappen"],
+    ans: 1,
+    exp: "Nov 2026 Sports: Dakar Youth Olympics = 10 medals (boxing golds Ambekar Meetei & Gunjan; Dhinidhi Desinghu 1st Indian woman swimmer medal); 100th GM = Anuj Shrivatri; Vaibhav Sooryavanshi hit 28-ball 100 & 52-ball 200; Rishabh Pant set WTC sixes record (89); India swept Men's (6th) & Women's (4th) ACT Hockey; Kimi Antonelli won F1 title."
+  },
+  {
+    id: "ca-new-56", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Punjab, Haryana & Chandigarh 2026",
+    q: "Which of the following 2026 regional milestones of Punjab, Haryana, and Chandigarh is NOT true?",
+    opts: ["Chandigarh's Sukhna Lake became India's 102nd Ramsar Site (and 1st in the UT) in October 2026","Punjab \u0026 Haryana farmers became the 1st in India to receive Soil Carbon Payments under the 'Aadi' programme","Haryana flagged off India's 1st Hydrogen Train (NaMo Green Rail, Jind–Sonipat) and opened a ₹594-Cr 1857 Memorial at Ambala","Punjab inaugurated India's 1st Chief Justices of India (CJI) Museum at Patiala"],
+    ans: 3,
+    exp: "India's 1st Chief Justices of India (CJI) Museum was inaugurated at O.P. Jindal Global University in Sonipat (Haryana), not Patiala. Meanwhile, Sukhna Lake (102nd Ramsar), Chandigarh's 99.93% literacy, PB+HR 'Aadi' Soil Carbon Payments, SANGAT clubs, Haryana's Jind–Sonipat Hydrogen train, and Ambala's 1857 Memorial are all accurate."
+  },
+  {
+    id: "ca-new-57", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Ramsar Milestone 100 to 103 (2026)",
+    q: "Match India's 2026 milestone Ramsar Wetlands: (1) 100th Site (June), (2) 101st Site (Aug), (3) 102nd Site (Oct), (4) 103rd Site (Oct — Total 103, highest in Asia).",
+    opts: ["1-Patna Bird Sanctuary, 2-Chhari-Dhand, 3-Shekha Jheel, 4-Glaw Lake","1-Surha Tal / JPN Bird Sanctuary (UP), 2-Glaw Lake (Arunachal), 3-Sukhna Lake (Chandigarh), 4-Sauj Jheel (Mainpuri, UP)","1-Harike, 2-Ropar, 3-Sukhna Lake, 4-Kanjli","1-Chilika, 2-Loktak, 3-Wular, 4-Kolleru"],
+    ans: 1,
+    exp: "India's 2026 Ramsar milestones: 97th–99th (early 2026: Patna BS, Chhari-Dhand, Shekha Jheel), 100th (June) = Jai Prakash Narayan Bird Sanctuary (Surha Tal, Ballia, UP), 101st (Aug) = Glaw Lake (Arunachal), 102nd (Oct) = Sukhna Lake (Chandigarh), 103rd (Oct) = Sauj Jheel (UP). Top states: TN (20), UP (14)."
+  },
+  {
+    id: "ca-new-58", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Budget & Economic Survey 2026 Numbers",
+    q: "According to Union Budget 2026–27 and Economic Survey 2025–26 (29 Jan), what were India's Fiscal Deficit target (% of GDP), FY26 Real GDP growth, and Forex Reserves (Jan 2026)?",
+    opts: ["Fiscal Deficit 4.8%, FY26 GDP 6.5%, Forex $620B","Fiscal Deficit 4.3% (CapEx ₹12.2L Cr), FY26 Real GDP 7.4%, Forex $701.4B","Fiscal Deficit 3.9%, FY26 GDP 8.1%, Forex $750B","Fiscal Deficit 4.5%, FY26 GDP 7.0%, Forex $645B"],
+    ans: 1,
+    exp: "Union Budget 2026–27 (total expenditure ₹53,47,315 Cr) targeted a 4.3% Fiscal Deficit and ₹12.2 lakh crore CapEx (0–4L Nil to >24L 30% slabs). Economic Survey 2025–26 pegged FY26 Real GDP growth at 7.4% and Forex Reserves at $701.4 billion."
+  },
+  {
+    id: "ca-new-59", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Jan–Oct Legal Acts & Institutions",
+    q: "Effective 1 October 2026, the Bankers' Books Evidence Act, 2026 replaced an 1891 statute primarily to cover cloud and digital banking records. Which of the following 2026 statutory/institutional updates is ALSO correct?",
+    opts: ["Transgender Persons (Amdt) Act, 2026 added the 'Eunuch' category; National Dental Commission (NDC) replaced DCI","131st Amendment Bill passed unanimously; GST Council 56th set 3 slabs","Income Tax Act 2025 deferred to 2028; CBI Dir replaced","UPSC marked its 75th Platinum Jubilee on 1 Oct 2026"],
+    ans: 0,
+    exp: "2026 statutory benchmarks: Transgender Persons (Amdt) Act 2026 added 'Eunuch'; National Dental Commission replaced DCI (19 Mar); Income Tax Act 2025 took effect 1 Apr 2026; UPSC marked its Centenary ('Manthan', 1 Oct 2026); 56th GST Council streamlined slabs to 5% & 18%."
+  },
+  {
+    id: "ca-new-60", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "May–Jul 2026 Tennis, Chess & FIFA",
+    q: "Match the mid-2026 sporting honours (May–Jul 2026): (1) 23rd FIFA WC Golden Ball & Golden Boot, (2) French Open 2026 Singles, (3) Wimbledon 2026 Singles, (4) Norway Chess & 1st World Yogasana.",
+    opts: ["1-Messi / Kane, 2-Alcaraz / Sabalenka, 3-Djokovic / Swiatek, 4-Gukesh / China","1-Mbappé / Yamal, 2-Sinner / Gauff, 3-Alcaraz / Swiatek, 4-Erigaisi / Japan","1-Rodri (Ball) / Kylian Mbappé (10 goals Boot), 2-Alexander Zverev \u0026 Mirra Andreeva, 3-Jannik Sinner \u0026 Linda Nosková, 4-R. Praggnanandhaa \u0026 India (114 medals in Ahmedabad)","1-Rodri / Haaland, 2-Zverev / Swiatek, 3-Sinner / Rybakina, 4-Anand / India"],
+    ans: 2,
+    exp: "May–Jul 2026 Sports: Spain beat Argentina at 23rd FIFA WC (Rodri Golden Ball, Mbappé 10g Boot, C. Ronaldo 1st to score in 6 WCs); French Open = Zverev & Andreeva; Wimbledon = Sinner & Nosková; R. Praggnanandhaa = 1st Indian Norway Chess winner; India won 102G/114 medals at 1st World Yogasana (Ahmedabad)."
+  },
+  {
+    id: "ca-new-61", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Jan–Apr Science, Treaties & Ecology",
+    q: "Which landmark global ocean treaty entered into force in January 2026 as an implementing agreement under UNCLOS, and where did Europe's 1st integrated lithium project (Keliber) and world's 1st permanent nuclear waste repository (Onkalo) come up?",
+    opts: ["London Dumping Protocol; Sweden","Madrid Protocol; Norway","Antarctic Treaty; Denmark","High Seas Treaty (BBNJ Agreement); Finland (Kokkola Keliber \u0026 Onkalo)"],
+    ans: 3,
+    exp: "Jan–Apr 2026 benchmarks: The High Seas Treaty (BBNJ) entered into force in January 2026 under UNCLOS. Finland hosted Europe's 1st integrated lithium project (Keliber, Kokkola) and the world's 1st permanent nuclear waste repository (Onkalo); Botswana sent 9 cheetahs to Kuno NP (Feb 2026)."
+  },
+  {
+    id: "ca-new-62", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Jan–Jul Defence Ships & Drills",
+    q: "Match the Jan–Jul 2026 Indian defence highlight: (1) Exercise Vayu Shakti 2026, (2) 1st Exercise PRAGATI (May, 12 nations), (3) INS Mahendragiri (F38, July), (4) Samudra Pradakshina.",
+    opts: ["1-Pokhran RJ (IAF, Akash SAM), 2-Umroi (Meghalaya), 3-6th P-17A frigate commissioned at Visakhapatnam, 4-1st Tri-Service all-women circumnavigation on IASV Triveni","1-Jodhpur, 2-Jaipur, 3-Corvette at Mumbai, 4-INS Tarangini Arctic voyage","1-Ambala, 2-Guwahati, 3-Destroyer at Kochi, 4-INSV Kaundinya voyage","1-Halwara, 2-Pune, 3-SSBN at Karwar, 4-ICGS Samudra Pratap drill"],
+    ans: 0,
+    exp: "Jan–Jul 2026 Defence: Ex Vayu Shakti (Pokhran, Akash SAM); 1st Ex PRAGATI (Umroi, Meghalaya); INS Mahendragiri 6th P-17A frigate (Visakhapatnam, Jul); Samudra Pradakshina (IASV Triveni 314-day all-women circumnavigation); Netra AEW&C FOC; Pinaka LRGR (Chandipur) & Kusha LR-SAM tests."
+  },
+  {
+    id: "ca-new-63", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Aug–Oct Finance, Culture & States",
+    q: "Match the Aug–Oct 2026 Indian milestone: (1) World's 100 Best Museums (9th globally / 1st Asia), (2) 1st WASH Social Bond issuer (₹180 Cr), (3) Strategic buyer for 60.72% IDBI Bank stake, (4) India's 1st 100% Organic UT (with 8th district Sankoo).",
+    opts: ["1-National Museum, 2-HUDCO, 3-Brookfield, 4-Puducherry","1-CSMV Museum Mumbai, 2-SIDBI, 3-Blackstone, 4-Lakshadweep","1-Salar Jung, 2-NABARD, 3-Temasek, 4-Andaman \u0026 Nicobar","1-Bihar Museum (Patna), 2-NABKISAN Finance, 3-Fairfax Financial (Canada), 4-Ladakh"],
+    ans: 3,
+    exp: "Aug–Oct 2026 anchors: Bihar Museum ranked 9th globally (1st in Asia); NABKISAN Finance issued India's 1st WASH Social Bond (Sagarmala issued 1st Blue Bond); Fairfax Financial won 60.72% IDBI Bank stake; Ladakh became India's 1st 100% Organic UT (Sankoo = 8th district)."
+  },
+  {
+    id: "ca-new-64", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "2026 Books & Obituaries (Jan–Nov)",
+    q: "Match the notable 2026 book/author or obituary: (1) 'Without Fear or Favour', (2) 'Tides of Time: Bharat's History through Murals in Parliament', (3) 'The Sage Who Reimagined Hinduism', (4) Founding Director AIIMS Bhubaneswar who passed away in Nov 2026.",
+    opts: ["1-Justice D.Y. Chandrachud, 2-Om Birla, 3-Sashi Tharoor, 4-Dr. Randeep Guleria","1-Justice Sanjay Kishan Kaul, 2-Sudha Murty, 3-Shashi Tharoor (Sree Narayana Guru), 4-Prof. Dr. Ashok Kumar Mahapatra (separated Jaga–Balia)","1-Justice Ranjan Gogoi, 2-Meenakshi Lekhi, 3-Pavan Varma, 4-Dr. K.S. Reddy","1-Fali S. Nariman, 2-Smriti Irani, 3-Arvind Sharma, 4-Dr. Devi Shetty"],
+    ans: 1,
+    exp: "2026 Books & Obits: 'Without Fear or Favour' = Justice Sanjay Kishan Kaul; 'Tides of Time' = Sudha Murty; 'The Sage Who Reimagined Hinduism' = Shashi Tharoor; 'Triumph of the Indian Republic' = Ram Nath Kovind; 'Endeavours' = N.K. Singh; Obits: Prof. Ashok K. Mahapatra, Asha Bhosle, Madhav Gadgil, Sir Garfield Sobers, Nana Patekar, Jogen Chowdhury."
+  },
+  {
+    id: "ca-new-65", sec: "current-affairs", source: "new", tag: "SSSC Target", meta: "Jan–Nov 2026 Verbatim Themes",
+    q: "Match the 2026 observance day to its exact 2026 theme: (1) 5 June World Environment Day (Host: Azerbaijan), (2) 16 Sep World Ozone Day, (3) 5 Nov World Tsunami Day, (4) 19 Nov World Toilet Day.",
+    opts: ["1-'Inspired by Nature. For Climate. For Our Future.', 2-'Global action for a cooler planet', 3-'Be Tsunami Ready: Resilience Starts With You', 4-'Safe toilets. Equal futures.'","1-'Beat Plastic Pollution', 2-'Montreal Protocol @39', 3-'Early Warning Systems', 4-'Accelerating Change'","1-'Land Restoration', 2-'Ozone for Life', 3-'Fighting Inequality', 4-'Making the Invisible Visible'","1-'Only One Earth', 2-'Global Cooperation', 3-'Sendai Seven', 4-'Valuing Toilets'"],
+    ans: 0,
+    exp: "2026 exact themes: 5 Jun Environment (Azerbaijan) = 'Inspired by Nature. For Climate. For Our Future.'; 16 Sep Ozone = 'Global action for a cooler planet'; 5 Nov Tsunami = 'Be Tsunami Ready: Resilience Starts With You'; 19 Nov Toilet = 'Safe toilets. Equal futures.'; 10 Nov Science = 'Common ground through science diplomacy'."
   },
 
   /* ================= 15. OBJECTIVE ENGLISH (GRAMMAR & USAGE) ================= */

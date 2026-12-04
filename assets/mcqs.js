@@ -13,7 +13,7 @@
     { id: "environment", num: "11", title: "Environment & Ecology", sub: "Protected Areas, 103 Ramsar Sites, WPA 1972 / EPA 1986 / NGT, AQI, Toxic Diseases & Climate Treaties", href: "environment.html", acc: "#166534" },
     { id: "art-culture", num: "12", title: "Art, Culture & Observance Days", sub: "Musicology, Gharanas, Classical & Folk Dances, UNESCO Monuments, Important Days & Books", href: "art-culture.html", acc: "#9d174d" },
     { id: "intl-sports", num: "13", title: "International Organisations & Sports", sub: "UN Agencies (FAO/WIPO/CERN/UNESCO), Summits & Treaties, Olympics, Asian Games & Sports Rules", href: "international-sports.html", acc: "#92400e" },
-    { id: "current-affairs", num: "14", title: "Current Affairs 2026 (Jan–Oct)", sub: "2026 Appointments, Nobels & Padma, Union Budget 2026–27 & 16th FC, Indices, Defence & Mega Sports", href: "current-affairs-aug-oct.html", acc: "#1e3a8a" },
+    { id: "current-affairs", num: "14", title: "Current Affairs 2026 (Jan–Nov)", sub: "2026 Appointments, Nobels, Booker, 57th IFFI, Budget, 132nd Bill, CCPI/CRI, PSLV-N1, COP31 & Mega Sports", href: "current-affairs-aug-oct.html", acc: "#1e3a8a" },
     { id: "english-objective", num: "15", title: "Objective English (Grammar)", sub: "Articles, Active/Passive Voice, Direct/Indirect Speech, Tenses, Prepositions, Rearrangement & Spellings", href: "english-objective.html", acc: "#4338ca" },
     { id: "english-vocab", num: "16", title: "Vocabulary Booster & Legal Latin", sub: "One-Word Substitution, Idioms & Proverbs, Synonyms/Antonyms, Phrasal Verbs & Court Legal Maxims", href: "english-booster.html", acc: "#5b21b6" }
   ];
